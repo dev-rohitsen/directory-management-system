@@ -1,0 +1,10 @@
+.git
+.gitignore
+.env
+.env.*
+README.md
+render.yaml
+Dockerfile
+.dockerignore
+Directory Management System/Directory Management System/Readme.txt
+Directory Management System/Directory Management System/Sql File

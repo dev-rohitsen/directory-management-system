@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: directory-management-system
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health.php
+    envVars:
+      - key: CLOUDFLARE_ACCOUNT_ID
+        value: 0dbcbea290a6e9dcba8f629175c05f58
+      - key: CLOUDFLARE_D1_DATABASE_ID
+        value: 9bfba6ac-ad29-4802-9f69-d2a06635d10f
+      - key: CLOUDFLARE_D1_DATABASE_NAME
+        value: directory-management-system
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false
